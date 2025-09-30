@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Technical Documentation: Git Basics</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav id="navbar">
+      <header>Git Basics</header>
+      <ul>
+        <li><a class="nav-link" href="#Introduction_to_Git">Introduction to Git</a></li>
+        <li><a class="nav-link" href="#Initializing_a_Repository">Initializing a Repository</a></li>
+        <li><a class="nav-link" href="#The_Three_States">The Three States</a></li>
+        <li><a class="nav-link" href="#Making_Commits">Making Commits</a></li>
+        <li><a class="nav-link" href="#Checking_the_Status">Checking the Status</a></li>
+      </ul>
+    </nav>
+    <main id="main-doc">
+      <section class="main-section" id="Introduction_to_Git">
+        <header>Introduction to Git</header>
+        <p>Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.</p>
+        <p>It was created by Linus Torvalds in 2005 for development of the Linux kernel, with other kernel developers contributing to its initial development. Git allows you to keep track of changes you make to files, so you have a record of what has been done, and you can revert to specific versions should you ever need to.</p>
+      </section>
+      <section class="main-section" id="Initializing_a_Repository">
+        <header>Initializing a Repository</header>
+        <p>To start using Git in a project, you need to create a Git repository. You can do this in two main ways:</p>
+        <ul>
+            <li>Initializing a new repository in an existing, untracked project.</li>
+            <li>Cloning an existing repository from another server.</li>
+        </ul>
+        <p>To initialize a new repository, navigate to your project's directory in your terminal and run the following command:</p>
+        <pre><code>git init</code></pre>
+      </section>
+      <section class="main-section" id="The_Three_States">
+        <header>The Three States</header>
+        <p>Git has three main states that your files can reside in: modified, staged, and committed.</p>
+        <ul>
+          <li><strong>Modified</strong> means that you have changed the file but have not committed it to your database yet.</li>
+          <li><strong>Staged</strong> means that you have marked a modified file in its current version to go into your next commit snapshot.</li>
+          <li><strong>Committed</strong> means that the data is safely stored in your local database.</li>
+        </ul>
+        <p>This leads us to the three main sections of a Git project: the Working Directory, the Staging Area, and the Git directory (repository).</p>
+      </section>
+      <section class="main-section" id="Making_Commits">
+        <header>Making Commits</header>
+        <p>After modifying files in your working directory, you need to stage them before you can commit them. The staging area is a file, generally contained in your Git directory, that stores information about what will go into your next commit.</p>
+        <p>To stage a file, you use the <code>git add</code> command. For example, to stage a file named <code>index.html</code>:</p>
+        <pre><code>git add index.html</code></pre>
+        <p>Once you have staged all the files you want, you create a commit using the <code>git commit</code> command. A commit is a snapshot of your staged changes at a point in time.</p>
+        <pre><code>git commit -m "Add initial version of the home page"</code></pre>
+        <p>The <code>-m</code> flag allows you to provide a commit message directly on the command line, which is a brief description of the changes you've made.</p>
+      </section>
+      <section class="main-section" id="Checking_the_Status">
+        <header>Checking the Status</header>
+        <p>To see the state of your files—which files are tracked, untracked, modified, or staged—you can use the <code>git status</code> command. This is one of the most frequently used commands in Git.</p>
+        <pre><code>git status</code></pre>
+        <p>If you want to see the history of commits that have been made, you can use the <code>git log</code> command. This command shows the commit history for the current branch, listing the most recent commits first.</p>
+        <pre><code>git log</code></pre>
+      </section>
+    </main>
+  </body>
+</html>
